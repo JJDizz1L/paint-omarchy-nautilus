@@ -12,21 +12,32 @@ Live, hot-reloading Omarchy theme palette for **GNOME Nautilus** (Files).
 
 ## Install
 
-```bash
-yay -S paint-omarchy-nautilus
-```
-## Enable (if Nautilus is already running)
+This package has been removed from the Arch User Repository [AUR] because it is specific to Omarchy only, so if you choose to use it, you must install and enable it manually.
 
-```bash
-systemctl --user enable --now paint-omarchy-nautilus-bootstrap && nautilus -q && nautilus &
+Alternatively, I suggest you REMOVE GNOME Nautilus File Manager from your Omarchy System and choose one of the following file managers to replace it as they both follow Omarchy theming automatically:
+**REMOVE GNOME NAUTILUS FROM OMARCHY**
+```
+sudo pacman -Rns nautilus-python nautilus
 ```
 
-OR manually:
+**Flea**
+https://github.com/thisisgm/flea
+
+**Strata**
+https://github.com/lgse/strata
+
+If you choose to stay with GNOME Nautilus, you can install this manually.
+Manually:
 ```bash
 git clone https://github.com/JJDizz1L/paint-omarchy-nautilus
 cd paint-omarchy-nautilus
 ./install.sh
 ```
+
+```bash
+systemctl --user enable --now paint-omarchy-nautilus-bootstrap && nautilus -q && nautilus &
+```
+
 
 ## How it works
 
